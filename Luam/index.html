@@ -18,81 +18,6 @@
 </head>
 <body>
 <script src="nav.js"></script>
-<!-- ============ HEADER ============ -->
-<!--<header class="sticky top-0 z-20 min-h-[89.1px] bg-night text-white max-lg:min-h-[94.1px] max-sm:min-h-[98.2px]">
-  <div class="relative mx-auto h-[89px] w-(--sheet) flow-root max-lg:h-[94px] max-sm:h-[98px]">
-
-    <a href="#" class="absolute left-[-35px] top-[37px] block h-[23px] w-[23px] opacity-70 max-xl:top-[50px] max-lg:left-[7px] max-lg:top-[42px] max-md:top-[57px] max-sm:left-[-23px] max-sm:top-[36px]">
-      <img src="images/luamline.png" alt="Luam" class="h-full w-full object-cover">
-    </a>
-
-     desktop nav (ΓëÑ992px) --
-    <nav class="absolute left-1/2 top-[30px] hidden -translate-x-1/2 text-[13px] leading-[13px] lg:block max-xl:top-[43px]" aria-label="Main">
-      <ul class="flex whitespace-nowrap">
-        <li><a href="index.html" class="flex items-center px-[33px] py-[10px] pl-[32px] text-sage">Home</a></li>
-        <li class="group relative">
-          <a tabindex="0" aria-haspopup="true" class="caret flex cursor-default items-center py-[10px] pr-[33px] pl-[32px] text-teal hover:text-[#28a7ff]">Programs</a>
-          <ul class="invisible absolute left-0 top-full z-[99] min-w-max group-hover:visible group-focus-within:visible">
-            <li><a href="ClinicalPractice.html" class="block bg-[#1b1b1b] px-[32px] py-[10px] text-white hover:bg-[#666]">Mental health care</a></li>
-            <li><a href="FromLuam.html" class="block bg-[#1b1b1b] px-[32px] py-[10px] text-white hover:bg-[#666]">Events</a></li>
-          </ul>
-        </li>
-        <li class="group relative">
-          <a tabindex="0" aria-haspopup="true" class="caret flex cursor-default items-center py-[10px] pr-[33px] pl-[32px] text-teal hover:text-[#28a7ff]">resources</a>
-          <ul class="invisible absolute left-0 top-full z-[99] min-w-max group-hover:visible group-focus-within:visible">
-          <!-- <li><a href="dashboard.html" class="block bg-[#1b1b1b] px-[32px] py-[10px] text-white hover:bg-[#666]">Symmetry</a></li>--
-            <li><a href="FromLuam.html" class="block bg-[#1b1b1b] px-[32px] py-[10px] text-white hover:bg-[#666]">Blog</a></li>
-	  <!--  <li><a href="pillars.html" class="block bg-[#1b1b1b] px-[32px] py-[10px] text-white hover:bg-[#666]">Four Pillars</a></li>--
-            <li><a href="library.html" class="block bg-[#1b1b1b] px-[32px] py-[10px] text-white hover:bg-[#666]">Library</a></li>
-            <li><a href="events.html" class="block bg-[#1b1b1b] px-[32px] py-[10px] text-white hover:bg-[#666]">Events</a></li>
-            <li><a href="Emergency.html" class="block bg-[#1b1b1b] px-[32px] py-[10px] text-white hover:bg-[#666]">emergency</a></li>
-          </ul>
-        </li>
-        <li><a href="#help" class="block py-[10px] pr-[33px] pl-[32px] text-teal hover:text-[#28a7ff]">Help</a></li>
-      </ul>
-    </nav>
-
-    <!-- hamburger, 768ΓÇô991px (original used a separate "one-level" menu here) --
-    <button type="button" data-menu-open="menu-md" aria-label="Open menu" class="absolute left-[654px] top-[35px] hidden h-[32px] w-[24px] items-center justify-center py-[4px] text-[24px] text-white max-lg:flex max-md:hidden">
-      <svg viewBox="0 0 16 16" class="h-[24px] w-[24px] fill-current"><rect y="1" width="16" height="2"/><rect y="7" width="16" height="2"/><rect y="13" width="16" height="2"/></svg>
-    </button>
-
-    <!-- hamburger, Γëñ767px --
-    <button type="button" data-menu-open="menu-sm" aria-label="Open menu" class="absolute left-1/2 top-[50px] hidden h-[29px] w-[21px] -translate-x-1/2 items-center justify-center text-white max-md:flex max-sm:left-[324px] max-sm:top-[36px] max-sm:w-[31px] max-sm:translate-x-0">
-      <svg viewBox="0 0 16 16" class="h-[21px] w-[21px] fill-current max-sm:h-[21px] max-sm:w-[21px]"><rect y="1" width="16" height="2"/><rect y="7" width="16" height="2"/><rect y="13" width="16" height="2"/></svg>
-    </button>
-  </div>
-</header>
-
-<!-- off-canvas menus --
-<div id="menu-sm" class="fixed inset-0 z-[100] hidden" role="dialog" aria-label="Menu">
-  <div data-menu-close class="absolute inset-0 bg-black/70"></div>
-  <div class="relative h-full w-[250px] max-sm:w-[250px] overflow-auto bg-black/95 p-[20px] text-center text-[20px]">
-    <button type="button" data-menu-close aria-label="Close menu" class="mb-[10px] ml-auto block h-[30px] w-[30px] text-white text-[24px] leading-none">&times;</button>
-    <ul>
-      <li><a href="Page1.html" class="block py-[10px] text-white">Home</a></li>
-      <li><span class="block py-[10px] text-white">Programs</span>
-        <ul class="text-[16px]"><li><a href="ClinicalPractice.html" class="block py-[6px] text-white/80">Mental health care</a></li><li><a href="FromLuam.html" class="block py-[6px] text-white/80">Wellness</a></li></ul></li>
-      <li><span class="block py-[10px] text-white">resources</span>
-	      <ul class="text-[16px]"><li><a href="dashboard.html" class="block py-[6px] text-white/80">Symmetry</a></li>--<li><a href="FromLuam.html" class="block py-[6px] text-white/80">Blog</a></li><li><a href="pillars.html" class="block py-[6px] text-white/80">Four Pillars</a></li>--<li><a href="library.html" class="block py-[6px] text-white/80">Library</a></li><li><a href="events.html" class="block py-[6px] text-white/80">Events</a></li><li><a href="Emergency.html" class="block py-[6px] text-white/80">emergency</a></li></ul></li>
-      <li><a href="#help" class="block py-[10px] text-white">Help</a></li>
-    </ul>
-  </div>
-</div>
-<div id="menu-md" class="fixed inset-0 z-[100] hidden" role="dialog" aria-label="Menu">
-  <div data-menu-close class="absolute inset-0 bg-black/70"></div>
-  <div class="relative h-full w-[250px] overflow-auto bg-black/95 p-[20px] text-[20px]">
-    <button type="button" data-menu-close aria-label="Close menu" class="mb-[10px] ml-auto block h-[30px] w-[30px] text-white text-[24px] leading-none">&times;</button>
-    <ul>
-      <li><a href="FromLuam.html" class="block py-[10px] text-white">FromLuam</a></li>
-      <li><a href="Terms.html" class="block py-[10px] text-white">Terms</a></li>
-      <li><a href="Emergency.html" class="block py-[10px] text-white">Emergency</a></li>
-      <li><a href="Page1.html" class="block py-[10px] text-white">Home</a></li>
-      <li><a href="Privacy.html" class="block py-[10px] text-white">Privacy</a></li>
-      <li><a href="FromLuam.html" class="block py-[10px] text-white">Blog</a></li>
-    </ul>
-  </div>
-</div>-->
 
 <main>
 <!-- ============ HERO ============ -->
@@ -191,214 +116,7 @@
     <p class="lq-priv"><span data-i18n="privacy">Nothing you tap here leaves your device.</span><span id="lq-count"></span></p>
   </div>
 </section>
-<!-- ============ INTRO ============ 
-<section id="intro" class="bg-mist">
-  <div class="relative mx-auto min-h-[396px] w-(--sheet) flow-root max-xl:flex max-xl:min-h-[217px] max-xl:flex-col max-xl:justify-center max-lg:min-h-[317px] max-md:min-h-[1068px] max-sm:min-h-[269px]">
-    <div class="mx-auto mt-[100px] w-[926px] max-xl:w-[800px] max-lg:my-px max-lg:w-[720px] max-md:w-[540px] max-sm:w-[340px]">
-      <div class="py-[30px]" data-reveal="fade" data-delay="500">
-        <h2 class="mx-auto mt-[64px] max-w-[700px] text-[60px] leading-[1.1] font-bold text-[#1d1d1d] max-lg:text-center max-md:text-[48px] max-sm:text-[37.5px]"><span class="text-sage">Calm Care.</span> Real Healing.</h2>
-        <h6 class="mx-[-80px] mt-[39px] text-center max-xl:mx-0">With Licensed Professionals </h6>
-      </div>
-    </div>
-  </div>
-</section> --hehe -->
 
-<!-- ============ ONE QUESTION (start.css / start.js) ============ 
-<section id="start" class="lq" aria-labelledby="lq-title">
-  <div class="lq-wrap">
-    <div class="lq-top">
-      <p class="lq-kicker" data-i18n="kicker">Not sure where to start?</p>
-      <div class="lq-lang" role="group" aria-label="Language">
-        <button type="button" data-lang="en" aria-pressed="true">English</button>
-        <button type="button" data-lang="sw" aria-pressed="false">Kiswahili</button>
-      </div>
-    </div>
-    <h2 id="lq-title" data-i18n="q">Are you building a life or just making a living?</h2>
-    <p class="lq-sub" data-i18n="sub">Tap one. There is no wrong answer, and nothing to fill in.</p>
-
-    <div class="lq-opts">
-      <button type="button" class="lq-opt" data-k="connection" aria-pressed="false"><span class="t" data-i18n="o.connection.l">Connection</span><span class="s" data-i18n="o.connection.s">The people in your life</span></button>
-      <button type="button" class="lq-opt" data-k="vitality" aria-pressed="false"><span class="t" data-i18n="o.vitality.l">Vitality</span><span class="s" data-i18n="o.vitality.s">My body</span></button>
-      <button type="button" class="lq-opt" data-k="attunement" aria-pressed="false"><span class="t" data-i18n="o.attunement.l">Attunement</span><span class="s" data-i18n="o.attunement.s">Understanding how you are really doing.</span></button>
-      <button type="button" class="lq-opt" data-k="purpose" aria-pressed="false"><span class="t" data-i18n="o.purpose.l">Purpose</span><span class="s" data-i18n="o.purpose.s">Deciding what makes life worthwhile</span></button>
-    </div>
-    <div class="lq-alts">
-      <button type="button" class="lq-alt" data-k="unsure" aria-pressed="false" data-i18n="x.unsure">Not sure</button>
-      <button type="button" class="lq-alt" data-k="ok" aria-pressed="false" data-i18n="x.ok">I am fine today</button>
-      <button type="button" class="lq-alt" data-k="help" aria-pressed="false" data-i18n="x.help">It is heavier than this</button>
-    </div>
-
-    <p class="lq-nojs">This question needs JavaScript. You can <a href="pillars.html">explore the four pillars</a>, or open the <a href="Emergency.html">Emergency page</a> if you need help now.</p>
-
-    <div class="lq-out" aria-live="polite">
-      <div class="lq-card" id="lq-action" hidden>
-        <p class="lq-tag"><span data-r="label"></span> &middot; <span data-i18n="twoMin">Two minutes</span></p>
-        <p class="lq-act" data-r="action"></p>
-        <p class="lq-why" data-r="why"></p>
-        <div class="lq-row">
-          <button type="button" class="lq-pill" id="lq-done" data-i18n="doneBtn">I did it</button>
-          <a class="lq-link" id="lq-read" data-track="checkin_next" data-track-label="read" href="blog/the-message-you-keep-meaning-to-send.html" hidden><span data-i18n="read">Read the short post</span></a>
-          <a class="lq-link" id="lq-watch" data-track="checkin_next" data-track-label="watch" href="pillars.html"><span data-i18n="watch">Watch the scene</span></a>
-        </div>
-        <div class="lq-next" id="lq-next" hidden>
-          <p class="lq-msg" data-i18n="doneMsg">Done. That counts. Come back whenever you like.</p>
-          <p class="lq-why" data-i18n="nextLead">Want to go further?</p>
-          <div class="lq-row">
-            <a class="lq-link" href="dashboard.html" data-track="checkin_next" data-track-label="symmetry" data-i18n="nextSym">Track how you feel over time with Symmetry</a>
-            <a class="lq-link" href="ServiceBooking.html" data-track="checkin_next" data-track-label="care" data-i18n="nextCare">Talk with a licensed psychologist</a>
-          </div>
-        </div>
-      </div>
-      <div class="lq-card" id="lq-help" hidden>
-        <p class="lq-tag" data-i18n="helpTag">Please talk to a person</p>
-        <p class="lq-act" data-i18n="helpLead">Thank you for saying so. A tip is not enough for this.</p>
-        <p class="lq-why" data-i18n="helpBody">Reach someone now: a person you trust, a clinician, or your nearest health facility. You do not have to explain it perfectly.</p>
-        <p class="lq-danger" data-i18n="helpDanger">In danger or thinking of ending your life? Call 999 or 112 now.</p>
-        <div class="lq-row">
-          <a class="lq-pill" href="Emergency.html" data-i18n="helpBtn">Open the Emergency page</a>
-        </div>
-      </div>
-    </div>
-
-    <p class="lq-priv"><span data-i18n="privacy">Nothing you tap here leaves your device.</span><span id="lq-count"></span></p>
-  </div>
-</section>
-
-<!-- ============ PROGRAMS CAROUSEL ============ 
-<section id="programs" class="bg-mist min-h-[580px] max-lg:min-h-0 max-sm:flex max-sm:min-h-[463px] max-sm:flex-col max-sm:justify-end">
-  <div id="carousel" data-interval="15000" class="relative mt-[70px] flex min-h-[511px] flex-col max-lg:min-h-[850px] max-md:min-h-[731px] max-sm:hidden">
-    <div class="relative flex grow flex-col overflow-hidden">
-      <div class="slide is-active grow" style="background: linear-gradient(180deg, #f5f0e7 0%, #eee6db 100%)" data-slide="0">
-        <div class="w-full px-[50px] py-[30px] max-lg:p-0">
-          <div class="flex min-h-[409px] ml-[17px] mr-auto w-[479px] max-xl:w-[397px] max-lg:mt-[467px] max-lg:mr-[-9px] max-lg:ml-auto max-lg:w-[820px] max-md:mr-0 max-md:w-[540px]">
-            <div class="flex w-full flex-col px-[40px] pt-[60px] pb-[15px] max-xl:pb-[32px] max-lg:px-[30px] max-lg:pt-[30px] max-lg:pb-[15px] max-md:px-[10px]">
-              <h3 data-reveal="from-right">For the clear thinker</h3>
-              <p class="mt-[20px] text-[20px] leading-[1.8]" data-reveal="from-right">Γ£ª You value clear thinking. Clear the clutter in your head.<br>
-Γ£ª Focus on one thought long enough to act on it.<br>
-Γ£ª Make space between thoughts so decisions feel calmer. </p>
-              <a href="dashboard.html#appointments" class="mt-[38px] mr-auto table rounded-[50px] bg-[#212121] pt-[14px] pr-[48px] pb-[16px] pl-[47px] text-[16px] leading-[1.4] font-semibold tracking-[1px] uppercase" data-reveal="from-right"><span class="text-cream">Start the conversation</span></a>
-            </div>
-          </div>
-          <img src="images/pexels-roman-odintsov-11025214.jpg" alt="" class="relative block rounded-[30px] object-cover mt-[-401px] mr-[8px] ml-auto h-[411px] w-[447px] max-xl:mt-[20px] max-lg:mt-[-820px] max-lg:mr-auto max-lg:w-[760px] max-md:h-[292px] max-md:w-[540px]" data-reveal="from-left">
-        </div>
-      </div>
-      <div class="slide grow" style="background: linear-gradient(180deg, #f4f1e6 0%, #e9e3d6 100%)" data-slide="1">
-        <div class="w-full px-[65px] py-[30px] max-lg:p-0 max-md:px-[70px]">
-          <div class="flex min-h-[409px] mr-auto w-[479px] max-xl:w-[397px] max-lg:mt-[459px] max-lg:mr-[-9px] max-lg:ml-auto max-lg:w-[820px] max-md:mr-0 max-md:w-[540px]">
-            <div class="flex w-full flex-col px-[40px] pt-[60px] pb-[15px] max-xl:pb-[32px] max-lg:px-[30px] max-lg:pt-[30px] max-lg:pb-[15px] max-md:px-[10px]">
-              <h3 data-reveal="from-right">For the steady one</h3>
-              <p class="mt-[20px] text-[20px] leading-[1.8]" data-reveal="from-right">Γ£ª You want to respond, not react. Break old reactive habits.<br>
-Γ£ª Build steadiness so feelings don't pull you around.<br>
-Γ£ª Come back to calm and respond clearly.</p>
-              <a href="dashboard.html#appointments" class="mt-[38px] mr-auto table rounded-[50px] bg-[#212121] pt-[14px] pr-[48px] pb-[16px] pl-[47px] text-[16px] leading-[1.4] font-bold tracking-[1px] uppercase" data-reveal="from-right"><span class="text-cream">Start the conversation</span></a>
-            </div>
-          </div>
-          <img src="images/pexels-ketut-subiyanto-4909317.jpg" alt="" class="relative block rounded-[30px] object-cover mt-[-425px] ml-auto h-[411px] w-[447px] max-lg:mt-[-829px] max-lg:mr-auto max-lg:w-[680px] max-md:h-[326px] max-md:w-[540px]" data-reveal="from-left">
-        </div>
-      </div>
-      <div class="slide grow" style="background: linear-gradient(180deg, #f6f1e8 0%, #efe7dc 100%)" data-slide="2">
-        <div class="w-full px-[65px] py-0 max-lg:px-0 max-md:px-[70px]">
-          <div class="flex min-h-[409px] mt-[30px] mr-auto w-[479px] max-xl:w-[397px] max-lg:mt-[457px] max-lg:mr-[-25px] max-lg:ml-auto max-lg:w-[820px] max-md:mr-0 max-md:w-[540px]">
-            <div class="flex w-full flex-col px-[40px] pt-[60px] pb-[15px] max-xl:pb-[32px] max-lg:px-[30px] max-lg:pt-[30px] max-lg:pb-[15px] max-md:px-[10px]">
-              <h3 data-reveal="from-right">For the focused mind</h3>
-              <p class="mt-[20px] text-[20px] leading-[1.8]" data-reveal="from-right">Γ£ª You decide where your attention goes. Get your focus back.<br>
-Γ£ª Make decisions with more confidence.<br>
-Γ£ª Feel in control of how you respond.</p>
-              <a href="dashboard.html#appointments" class="mt-[38px] mr-auto table rounded-[50px] bg-[#212121] pt-[14px] pr-[48px] pb-[16px] pl-[47px] text-[16px] leading-[1.4] font-semibold tracking-[1px] uppercase" data-reveal="from-right"><span class="text-cream">Start the conversation</span></a>
-            </div>
-          </div>
-          <img src="images/pexels-stephen-chabala-2125548-15825659.jpg" alt="" class="relative block rounded-[30px] object-cover mt-[-446px] ml-auto h-[411px] w-[447px] object-[50%_30.39%] max-lg:mt-[-820px] max-lg:mr-auto max-lg:w-[680px] max-md:h-[326px] max-md:w-[540px]" data-reveal="from-left">
-        </div>
-      </div>
-      <div class="slide grow" style="background: linear-gradient(180deg, #f8f4ec 0%, #f2ede5 100%)" data-slide="3">
-        <div class="w-full px-[65px] py-[30px] max-lg:p-0 max-md:px-[70px]">
-          <div class="flex min-h-[409px] mr-auto w-[479px] max-xl:w-[397px] max-lg:mt-[479px] max-lg:mr-0 max-lg:ml-0 max-lg:w-auto">
-            <div class="flex w-full flex-col px-[40px] pt-[60px] pb-[15px] max-xl:pb-[32px] max-lg:px-[30px] max-lg:pt-[30px] max-lg:pb-[15px] max-md:px-[10px]">
-              <h3 data-reveal="from-right">For the one ready to reset</h3>
-              <p class="mt-[20px] text-[20px] leading-[1.8]" data-reveal="from-right">Γ£ª You are ready to change the pattern. Step out of unhelpful coping.<br>
-Γ£ª Feel steadier under pressure.<br>
-Γ£ª Find clear next steps.</p>
-              <a href="dashboard.html#appointments" class="mt-[38px] mr-auto table rounded-[50px] bg-[#212121] pt-[14px] pr-[48px] pb-[16px] pl-[47px] text-[16px] leading-[1.4] font-semibold tracking-[1px] uppercase" data-reveal="from-right"><span class="text-cream">Start the conversation</span></a>
-            </div>
-          </div>
-          <img src="images/pexels-zebari-visuals-1510344-37476354.jpg" alt="" class="relative block rounded-[30px] object-cover mt-[-425px] ml-auto h-[411px] w-[447px] object-[50%_20.55%] max-lg:mt-[-833px] max-lg:mr-auto max-lg:w-[680px] max-md:h-[326px] max-md:w-[540px]" data-reveal="from-left">
-        </div>
-      </div>
-    </div>
-    <button type="button" data-slide-nav="prev" aria-label="Previous" class="absolute top-1/2 left-0 z-[2] flex h-[50px] w-[50px] -translate-y-1/2 items-center justify-center p-[5px] text-white hover:text-sky max-md:hidden">
-      <svg viewBox="0 0 477.175 477.175" class="h-[40px] w-[40px] fill-current"><path d="M145.188,238.575l215.5-215.5c5.3-5.3,5.3-13.8,0-19.1s-13.8-5.3-19.1,0l-225.1,225.1c-5.3,5.3-5.3,13.8,0,19.1l225.1,225c2.6,2.6,6.1,4,9.5,4s6.9-1.3,9.5-4c5.3-5.3,5.3-13.8,0-19.1L145.188,238.575z"/></svg></button>
-    <button type="button" data-slide-nav="next" aria-label="Next" class="absolute top-1/2 right-0 z-[2] flex h-[50px] w-[50px] -translate-y-1/2 items-center justify-center p-[5px] text-white hover:text-sky max-md:hidden">
-      <svg viewBox="0 0 477.175 477.175" class="h-[40px] w-[40px] fill-current"><path d="M360.731,229.075l-225.1-225.1c-5.3-5.3-13.8-5.3-19.1,0s-5.3,13.8,0,19.1l215.5,215.5l-215.5,215.5c-5.3,5.3-5.3,13.8,0,19.1c2.6,2.6,6.1,4,9.5,4c3.4,0,6.9-1.3,9.5-4l225.1-225.1C365.931,242.875,365.931,234.275,360.731,229.075z"/></svg></button>
-  </div>
-
-  
-  <div class="hidden min-h-[409px] max-md:block max-lg:mt-[51px]">
-    <div class="px-[10px] pt-[30px] pb-[15px]">
-      <h3>Psychological optimization </h3>
-      <p class="mt-[20px] text-[20px] leading-[1.8]">Feeling stuck isn't a setback; itΓÇÖs a natural pause in your progress. Shake off the heaviness and turn this season into the restoration that fuels your next breakthrough. </p>
-      <a href="dashboard.html#appointments" class="mt-[38px] mr-auto table rounded-[50px] bg-[#212121] pt-[14px] pr-[48px] pb-[16px] pl-[47px] text-[16px] leading-[1.4] font-semibold tracking-[1px] text-[#fafcff] uppercase">let's talk</a>
-    </div>
-  </div>
-</section>
--->
-<!-- ============ HOW WE LOCK IN PROGRESS ============ 
-<section id="progress" class="min-h-[1441px] bg-mist text-center max-xl:min-h-[1221px] max-lg:min-h-[2049px] max-md:min-h-[3004px] max-sm:min-h-[2128px]">
-  <h2 class="mx-auto mt-[141px] table text-[57.7778px] leading-[1.1] font-bold text-night max-md:mt-[60px] max-md:text-[43.3333px] max-sm:text-[36.1111px]" data-reveal="fade">How you lock in progress Γ£ª</h2>
-  <p class="mx-auto mt-[56px] w-[778px] text-[20.4445px] max-lg:w-[720px] max-md:w-[540px] max-md:text-[18.1728px] max-sm:w-[340px]" data-reveal="fade">You notice things. Symmetry turns what you notice each day into clear patterns, so the noise in your head starts to make sense.</p>
-  <div class="mt-[273px] h-[328px] w-full bg-night md:max-lg:hidden max-sm:hidden"></div>
-
-  <div class="mx-auto flow-root mt-[-519px] w-[1102px] max-xl:mt-[20px] max-xl:w-[800px] max-lg:mt-[213px] max-lg:w-[587px] max-md:mt-[20px] max-md:w-[540px] max-sm:w-[340px]">
-    <div class="m-[-13px] flex flex-wrap max-md:mx-0">
-
-      <!-- column 1 
-      <div class="flex w-1/3 flex-col max-lg:w-1/2 max-md:w-full">
-        <div class="flex min-h-[651px] shrink-0 grow-[30] p-[13px] max-md:px-0 max-xl:min-h-[473px] max-lg:min-h-[553px] max-md:min-h-[1017px] max-sm:min-h-[521px]">
-          <div class="relative flex-1 rounded-[30px] bg-cover bg-no-repeat text-left" style="background-image: linear-gradient(to bottom, rgba(71,138,201,0), rgba(26,26,26,.8)), url('images/gieziuzziel-shadow-tree-2798488_1920.jpg'); background-position: 50% 50%, 74.31% 50%;">
-            <h4 class="mt-[423px] mr-[49px] ml-[20px] font-black text-[#dfdfdf] [text-shadow:2px_2px_8px_#000] max-xl:mx-0 max-lg:mt-[409px] max-lg:mr-[-13px] max-lg:ml-[13px] max-sm:mt-[362px]">01//You notice the kelele.</h4>
-            <p class="mt-[15px] mr-[36px] ml-[24px] leading-[1.8] text-white max-xl:mx-0 max-lg:mt-[13px] max-lg:mr-[-13px] max-lg:ml-[13px] max-sm:mt-0">You recognise the frequency.</p>
-          </div>
-        </div>
-        <div class="min-h-[153px] shrink-0 grow-[30] p-[13px] max-md:px-0 max-xl:min-h-[111px] max-lg:min-h-0"><div class="p-[30px]"></div></div>
-      </div>
-
-      <!-- column 2 
-      <div class="flex w-1/3 flex-col max-lg:w-1/2 max-md:w-full">
-        <div class="shrink-0 grow-[20] p-[13px] max-md:px-0" data-reveal="fade"><div class="p-[30px]"></div></div>
-        <div class="flex min-h-[610px] shrink-0 grow-[20] p-[13px] max-md:px-0 max-xl:min-h-[540px] max-lg:min-h-[497px] max-md:min-h-[897px] max-sm:min-h-[565px]">
-          <div class="relative flex-1 rounded-[30px] bg-cover bg-no-repeat px-[28px] text-left max-md:px-[10px]" style="background-image: linear-gradient(to bottom, rgba(71,138,201,0), rgba(26,26,26,.78)), url('images/pexels-akoonie-12446782.jpg'); background-position: 50% 50%, 50% 50%;">
-            <h4 class="mt-[397px] mr-[120px] font-bold text-mist [text-shadow:2px_2px_8px_rgba(0,0,0,.4)] max-xl:mr-[19px] max-lg:mt-[355px] max-lg:mr-0 max-sm:mr-0">02//You follow the flow.</h4>
-            <p class="mt-[13px] mr-[4px] leading-[1.8] text-white max-xl:mr-0">You observe your own rhythm. </p>
-          </div>
-        </div>
-        <div class="min-h-[86px] shrink-0 grow-[20] p-[13px] max-md:px-0 max-xl:min-h-[62px] max-lg:min-h-0"><div class="p-[30px]"></div></div>
-      </div>
-
-      <!-- column 3 
-      <div class="flex w-1/3 flex-col max-lg:w-full">
-        <div class="min-h-[120px] shrink-0 grow-[30] p-[13px] max-md:px-0 max-lg:min-h-0 max-md:min-h-[176px] max-sm:min-h-[111px]"><div class="p-[30px]"></div></div>
-        <div class="flex min-h-[684px] shrink-0 grow-[30] p-[13px] max-md:px-0 max-xl:min-h-[497px] max-lg:min-h-[578px] max-md:min-h-[532px] max-sm:min-h-[446px]">
-          <div class="relative flex-1 rounded-[30px] bg-cover bg-no-repeat py-[14px] text-center max-md:text-left" style="background-image: linear-gradient(to bottom, rgba(71,138,201,0), rgba(26,26,26,.78)), url('images/duncannelson-boat-499585_1920.jpg'); background-position: 50% 50%, 50% 50%;">
-            <h4 class="mt-[450px] mr-[161px] font-extrabold text-mist max-xl:mr-[60px] max-lg:mt-[322px] max-lg:mr-[207px] max-lg:ml-[-147px] max-md:mr-[160px] max-sm:mt-[285px] max-sm:mr-[82px] max-sm:ml-[-82px]">03//You see in full color.</h4>
-            <p class="mt-[13px] mr-[34px] ml-[24px] text-left leading-[1.8] text-white max-xl:mx-0 max-lg:mr-[-40px] max-lg:ml-[40px] max-md:mx-0 max-sm:mt-[7px] max-sm:mr-[-13px] max-sm:ml-[13px]">You hold the mirror. </p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <a href="dashboard.html" class="mt-0 mr-auto mb-[60px] ml-[calc(var(--sheet-off)_+_19px)] table rounded-[50px] border-2 border-white bg-night pt-[14px] pr-[30px] pb-[15px] pl-[30px] text-[14px] leading-[1.4] font-bold tracking-[1px] text-white uppercase hover:border-sage hover:bg-sage max-xl:ml-(--sheet-off) max-lg:mt-[129px] max-lg:mb-[56px] max-md:mt-0 max-sm:mt-[20px]">Start your check-in </a>
-</section>
-
-<!-- ============ SYMMETRY LOGO BAND ============ 
-<section id="symmetry-logo" class="bg-night">
-  <div class="relative mx-auto min-h-[206px] w-(--sheet) flow-root max-sm:min-h-[198px]">
-    <img src="images/symmetrytxt.png" alt="symmetry" data-reveal="from-left" class="relative mt-[85px] mr-[337px] ml-auto block h-[36px] w-[400px] object-contain max-lg:mt-[78px] max-lg:mr-[122px] max-sm:mt-[84px] max-sm:mr-[-30px] max-sm:h-[31px] max-sm:w-[340px]">
-    <img src="images/symmetrysvg.png" alt="" data-reveal="from-bottom" class="relative mt-[-42px] mb-[60px] mr-auto ml-[448px] block h-[48px] w-[48px] object-contain max-lg:ml-[255px] max-sm:mt-[-40px] max-sm:ml-[72px]">
-  </div>
-</section> -->
-
-<!-- ============ BUILT ON SCIENCE ============ -->
 <!-- ============ CARRIED TOGETHER (carried.js) ============
      Replace the whole existing <section id="science" ...> ... </section> block in index.html with this file.
      Add  <script src="carried.js"></script>  right after start.js.
@@ -460,33 +178,7 @@
   </div>
 </section>
 
-<!-- ============ INFO & WHAT'S NEXT ============ -->
 
-<!-- ============ BLOG ============ 
-<section id="blog" class="bg-night text-center">
-  <div class="relative mx-auto min-h-screen w-(--sheet) flow-root max-xl:flex max-xl:min-h-[637px] max-xl:flex-col max-xl:justify-center max-sm:flow-root max-sm:min-h-[803px]">
-    <div class="mt-[137px] mb-[60px] max-sm:mt-[39px]">
-      <div class="grid min-h-[452px] grid-cols-2 text-left max-lg:grid-cols-1 max-sm:min-h-[606px]">
-        <article class="px-[20px] pb-[30px] max-lg:px-0 max-lg:pb-0">
-          <a href="blog/brain-gardening.html"><img src="images/peggychoucair-statue-7005369_1920.jpg" alt="" class="relative mt-[-43px] mr-auto ml-[-13px] block h-[298px] w-[530px] object-cover max-lg:ml-[7px] max-sm:ml-0 max-sm:h-[191px] max-sm:w-[340px]"></a>
-          <div class="relative mt-[-15px] mr-auto ml-[34px] min-h-[194px] w-[276px] bg-mist p-[20px] max-lg:mt-[-106px] max-lg:ml-[7px] max-lg:w-[359px] max-sm:mt-[-29px] max-sm:mb-[-30px] max-sm:ml-0 max-sm:w-[241px]">
-            <h4 class="table text-[21px] leading-[1.2] font-bold uppercase"><a href="blog/brain-gardening.html">Brain Gardening</a></h4>
-            <div class="mt-[14px] table text-[18px] leading-[1.6] max-md:text-[16px]">What do Math, music and martial arts have in common?</div>
-            <a href="FromLuam.html" class="mt-[16px] mr-[154px] table border-b-2 border-[#478ac9] text-center leading-[1.4]">Coming soon </a>
-          </div>
-        </article>
-        <article class="px-[20px] pb-[30px] max-lg:px-0 max-lg:pb-0">
-          <a href="blog/niksen.html"><img src="images/frankyfromgermany-chameleon-540655_1920.jpg" alt="" class="relative mt-[-43px] mr-auto ml-[-13px] block h-[298px] w-[530px] object-cover max-lg:ml-[7px] max-sm:ml-0 max-sm:h-[191px] max-sm:w-[340px]"></a>
-          <div class="relative mt-[-15px] mr-auto ml-[34px] min-h-[194px] w-[276px] bg-mist p-[20px] max-lg:mt-[-106px] max-lg:ml-[7px] max-lg:w-[359px] max-sm:mt-[-29px] max-sm:mb-[-30px] max-sm:ml-0 max-sm:w-[241px]">
-            <h4 class="table text-[21px] leading-[1.2] font-bold uppercase"><a href="blog/niksen.html">Niksen</a></h4>
-            <div class="mt-[14px] table text-[18px] leading-[1.6] max-md:text-[16px]">The power of idling .</div>
-            <a href="FromLuam.html" class="mt-[16px] mr-[154px] table border-b-2 border-[#478ac9] text-center leading-[1.4]">Coming soon </a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </div>
-</section> -->
 
 <!-- ============ FOUR SHORT READS (start.css) ============ -->
 <section id="reads" class="rd" aria-labelledby="rd-title">
@@ -521,15 +213,6 @@
     </div>
   </div>
 </section>
-<!--<section id="info" class="bg-night text-white">
-  <div class="relative mx-auto min-h-[871px] w-(--sheet) flow-root max-xl:flex max-xl:flex-col max-xl:justify-center max-sm:flow-root">
-    <h1 class="mx-auto mt-[68px] w-[592px] max-w-[400px] text-[48px] leading-[1.1] text-[#b2fffc] max-md:w-[540px] max-md:mt-[60px] max-sm:w-[340px] max-sm:text-[36px]">Currently researching</h1>
-    <div class="mt-[81px] mb-[60px] min-h-[591px] rounded-[50px] bg-cover bg-center bg-no-repeat p-[30px] max-md:px-[10px] max-sm:px-0" style="background-image: url('images/pexels-paul-uchechukwu-246994638-364489171.jpg');" data-reveal="fade">
-      <h1 class="mt-[50px] mr-[552px] text-[72px] leading-[1.1] text-[#ffeff7] max-xl:mt-[8px] max-xl:mr-[352px] max-xl:text-[60px] max-lg:mt-[62px] max-lg:mr-[132px] max-md:mt-[120px] max-md:mr-0 max-md:text-[48px] max-sm:mx-[10px] max-sm:mt-[201px] max-sm:text-[36px]"> A flexible mind, for the generation that grew up online.</h1>
-      <a href="" class="mt-[50px] mr-auto table rounded-[50px] bg-night pt-[16px] pr-[30px] pb-[17px] pl-[30px] text-center text-[14px] leading-[1.4] font-bold tracking-[1px] uppercase hover:bg-[#c4eadf] max-sm:mt-[80px]">Coming Next </a>
-    </div>
-  </div>
-</section>-->
 
 <!-- ============ HELP / FAQ ============ -->
 <section id="block-13">
@@ -579,8 +262,8 @@
         </div>
         <div class="min-h-[227px] w-1/3 p-[15px] max-md:px-0 max-xl:min-h-[159px] max-lg:min-h-[100px] max-md:w-full">
           <div class="px-[30px] py-[20px] max-md:px-[10px]">
-            <a href="symmetry.html" class="mr-auto table leading-[1.4] border-b border-transparent font-medium hover:border-sage">Symmetry </a>
-            <a href="FromLuam.html" class="mt-[16px] mr-auto table leading-[1.4] border-b border-transparent font-medium hover:border-sage">Blog </a>
+           
+            <a href="blog/" class="mt-[16px] mr-auto table leading-[1.4] border-b border-transparent font-medium hover:border-sage">Blog </a>
             <a href="emergency.html" class="mt-[16px] mr-auto table leading-[1.4] border-b border-transparent font-medium hover:border-sage">Emergency </a>
             <a href="#block-13" class="mt-[16px] mr-auto table leading-[1.4] border-b border-transparent font-medium hover:border-sage">Help </a>
           </div>
