@@ -4,36 +4,56 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Psychiatrist &amp; Psychologist in Nairobi | Book a Consultation | Luam</title>
-<meta name="description" content="Book a confidential consultation with licensed psychiatrists and psychologists in Nairobi. Treatment for depression, anxiety, trauma, bipolar disorder and more. In person or by video. KES 3,000 per session.">
+<title>Psychiatrist &amp; Psychologist in Nairobi | Luam</title>
+<meta name="description" content="Book a confidential consultation with licensed psychiatrists and psychologists in Nairobi. Depression, anxiety, trauma, bipolar and more. In person or online. KES 3,000 per session.">
 <link rel="canonical" href="https://luam.co.ke/">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="alternate" hreflang="en-ke" href="https://luam.co.ke/">
+<link rel="alternate" hreflang="x-default" href="https://luam.co.ke/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#EEF0EA">
+<meta name="geo.region" content="KE-30">
+<meta name="geo.placename" content="Nairobi">
 <link rel="icon" type="image/png" href="images/luamline.png">
+<link rel="apple-touch-icon" href="images/luamline.png">
 
 <!-- Social sharing (create images/og-share.jpg at 1200x630) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Luam">
 <meta property="og:locale" content="en_KE">
-<meta property="og:title" content="Psychiatric and psychological care in Nairobi | Luam">
+<meta property="og:title" content="Psychiatrist &amp; Psychologist in Nairobi | Luam">
 <meta property="og:description" content="Confidential care from licensed Kenyan psychiatrists and psychologists. In person in Nairobi or by video.">
 <meta property="og:url" content="https://luam.co.ke/">
 <meta property="og:image" content="https://luam.co.ke/images/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Luam: psychiatric and psychological care in Nairobi">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Psychiatrist &amp; Psychologist in Nairobi | Luam">
+<meta name="twitter:description" content="Confidential care from licensed Kenyan psychiatrists and psychologists. In person or by video.">
+<meta name="twitter:image" content="https://luam.co.ke/images/og-share.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
-<!-- Structured data. Fill every [bracket] with real information, or delete that line. -->
+<!-- Structured data. Add "streetAddress" and "openingHours" to the clinic node once you have real values; do not publish placeholders. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://luam.co.ke/#website",
+      "url": "https://luam.co.ke/",
+      "name": "Luam",
+      "inLanguage": "en-KE",
+      "publisher": {"@id": "https://luam.co.ke/#clinic"}
+    },
+    {
       "@type": ["MedicalBusiness", "LocalBusiness"],
       "@id": "https://luam.co.ke/#clinic",
       "name": "Luam",
+      "description": "Psychiatric and psychological care in Nairobi from licensed Kenyan clinicians, in person and by video.",
       "url": "https://luam.co.ke/",
       "logo": "https://luam.co.ke/images/luamline.png",
       "image": "https://luam.co.ke/images/og-share.jpg",
@@ -41,20 +61,57 @@
       "email": "hello@luam.co.ke",
       "medicalSpecialty": ["Psychiatric", "Psychology"],
       "priceRange": "KES 3,000",
+      "currenciesAccepted": "KES",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "[street address]",
         "addressLocality": "Nairobi",
         "addressCountry": "KE"
       },
-      "areaServed": "Nairobi, Kenya",
-      "openingHours": "[e.g. Mo-Fr 08:00-18:00]"
+      "areaServed": [
+        {"@type": "City", "name": "Nairobi"},
+        {"@type": "Country", "name": "Kenya"}
+      ],
+      "availableService": [
+        {"@type": "MedicalTherapy", "name": "Psychiatric consultation"},
+        {"@type": "MedicalTherapy", "name": "Psychotherapy"},
+        {"@type": "MedicalTherapy", "name": "Online video consultation"}
+      ],
+      "makesOffer": {
+        "@type": "Offer",
+        "name": "Consultation or follow-up session",
+        "price": "3000",
+        "priceCurrency": "KES"
+      },
+      "employee": [
+        {"@id": "https://luam.co.ke/#hyline-keya-morara"},
+        {"@id": "https://luam.co.ke/#mwaniga-mwavua"}
+      ]
+    },
+    {
+      "@type": "Physician",
+      "@id": "https://luam.co.ke/#hyline-keya-morara",
+      "name": "Dr. Hyline Keya Morara",
+      "medicalSpecialty": "Psychiatric",
+      "description": "Licensed clinical psychiatrist (registration no. 11565) in Nairobi.",
+      "image": "https://luam.co.ke/images/psychiatristPic2rm.jpeg",
+      "worksFor": {"@id": "https://luam.co.ke/#clinic"}
+    },
+    {
+      "@type": "Person",
+      "@id": "https://luam.co.ke/#mwaniga-mwavua",
+      "name": "Dr. Mwaniga Mwavua",
+      "honorificSuffix": "PhD",
+      "jobTitle": "Licensed Clinical Psychologist",
+      "description": "Licensed clinical psychologist (licence no. CP0352P26) offering interpersonal therapy, couples therapy, group therapy and corporate mental wellness.",
+      "image": "https://luam.co.ke/images/psychologistPic.jpeg",
+      "worksFor": {"@id": "https://luam.co.ke/#clinic"}
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type":"Question","name":"Is everything I say confidential?","acceptedAnswer":{"@type":"Answer","text":"Yes. What you discuss with your clinician stays between you, in line with professional and legal confidentiality standards — with the only exceptions being situations where there's a risk to your safety or someone else's, which your clinician will always explain clearly."}},
-        {"@type":"Question","name":"What actually happens in the first session?","acceptedAnswer":{"@type":"Answer","text":"Your clinician will ask about what's brought you in, your history, and what support looks like for you. There's no obligation to have the \"right words\" — it's a conversation, not a test."}},
+        {"@type":"Question","name":"Is everything I say confidential?","acceptedAnswer":{"@type":"Answer","text":"Yes. What you discuss with your clinician stays between you, in line with professional and legal confidentiality standards, with the only exceptions being situations where there's a risk to your safety or someone else's, which your clinician will always explain clearly."}},
+        {"@type":"Question","name":"What actually happens in the first session?","acceptedAnswer":{"@type":"Answer","text":"Your clinician will ask about what's brought you in, your history, and what support looks like for you. There's no obligation to have the \"right words\". It's a conversation, not a test."}},
+        {"@type":"Question","name":"How much does a session cost?","acceptedAnswer":{"@type":"Answer","text":"An initial consultation, a follow-up session and a video consultation each cost KES 3,000. Sliding-scale support is available on request."}},
         {"@type":"Question","name":"Can I have sessions by video instead of in person?","acceptedAnswer":{"@type":"Answer","text":"Yes, most of our clinicians offer video consultations, and many patients continue their entire course of care this way."}},
         {"@type":"Question","name":"Do I need a referral to book?","acceptedAnswer":{"@type":"Answer","text":"No referral is needed. You can book directly, whether this is your first time seeking care or you're switching providers. Doctors, schools, employers and family members can also refer someone to us using the referral form on this page."}},
         {"@type":"Question","name":"How do I refer a patient, student, employee or family member?","acceptedAnswer":{"@type":"Answer","text":"Use the referral form on this page. It takes about two minutes. We contact the person within one working day, with their agreement, and confirm receipt to you."}},
@@ -119,452 +176,207 @@
     border-radius:4px;
   }
 
-  .wrap{
-    max-width:1120px;
-    margin:0 auto;
-    padding:0 28px;
-  }
+  .wrap{max-width:1120px; margin:0 auto; padding:0 28px;}
 
   /* ---------- Header ---------- */
   header{
-    position:sticky;
-    top:0;
-    z-index:50;
+    position:sticky; top:0; z-index:50;
     background:rgba(238,240,234,0.92);
     backdrop-filter:blur(8px);
     border-bottom:1px solid var(--line);
   }
   .nav-row{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
+    display:flex; align-items:center; justify-content:space-between;
     gap:clamp(16px, 2.2vw, 32px);
     padding:18px 0;
   }
   .nav-row > .btn{flex:none; white-space:nowrap; padding:11px 20px;}
   .logo{
-    flex:none;
-    white-space:nowrap;
-    display:flex;
-    align-items:center;
-    gap:10px;
-    font-family:'Fraunces', serif;
-    font-weight:600;
-    font-size:1.35rem;
-    letter-spacing:0.01em;
-    text-decoration:none;
-    color:var(--ink);
+    flex:none; white-space:nowrap;
+    display:flex; align-items:center; gap:10px;
+    font-family:'Fraunces', serif; font-weight:600; font-size:1.35rem;
+    letter-spacing:0.01em; text-decoration:none; color:var(--ink);
   }
   .logo img{height:34px; width:auto;}
   .logo span span{color:var(--teal);}
   nav.primary-nav{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    flex:1 1 auto;
-    min-width:0;
+    display:flex; align-items:center; justify-content:center;
+    flex:1 1 auto; min-width:0;
     gap:clamp(14px, 1.8vw, 28px);
   }
   nav.primary-nav a{
     text-decoration:none;
     font-size:clamp(0.86rem, 0.3vw + 0.78rem, 0.95rem);
-    white-space:nowrap;
-    color:var(--ink-soft);
+    white-space:nowrap; color:var(--ink-soft);
   }
   nav.primary-nav a:hover{color:var(--ink);}
-  .nav-emergency{
-    color:var(--teal-deep) !important;
-    font-weight:500;
-  }
+  .nav-emergency{color:var(--teal-deep) !important; font-weight:500;}
   .btn{
-    display:inline-block;
-    background:var(--teal);
-    color:var(--white);
-    padding:12px 22px;
-    border-radius:10px;
-    text-decoration:none;
-    font-weight:500;
-    font-size:0.95rem;
-    border:none;
-    cursor:pointer;
-    transition:background 0.15s ease;
-    font-family:inherit;
+    display:inline-block; background:var(--teal); color:var(--white);
+    padding:12px 22px; border-radius:10px; text-decoration:none;
+    font-weight:500; font-size:0.95rem; border:none; cursor:pointer;
+    transition:background 0.15s ease; font-family:inherit;
   }
   .btn:hover{background:var(--teal-deep);}
-  .btn-outline{
-    background:transparent;
-    color:var(--teal-deep);
-    border:1.5px solid var(--teal);
-  }
+  .btn-outline{background:transparent; color:var(--teal-deep); border:1.5px solid var(--teal);}
   .btn-outline:hover{background:var(--sage); color:var(--teal-deep);}
   .btn[disabled]{opacity:0.6; cursor:progress;}
   .menu-toggle{display:none; background:none; border:none; cursor:pointer;}
 
   /* ---------- Crisis strip ---------- */
-  .crisis-strip{
-    background:var(--teal-deep);
-    color:var(--white);
-  }
+  .crisis-strip{background:var(--teal-deep); color:var(--white);}
   .crisis-strip .wrap{
-    display:flex;
-    flex-wrap:wrap;
-    align-items:center;
-    justify-content:space-between;
-    gap:10px;
-    padding:10px 28px;
-    font-size:0.88rem;
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
+    gap:10px; padding:10px 28px; font-size:0.88rem;
   }
-  .crisis-strip a{
-    color:var(--white);
-    text-decoration:underline;
-    text-underline-offset:2px;
-  }
+  .crisis-strip a{color:var(--white); text-decoration:underline; text-underline-offset:2px;}
 
   /* ---------- Hero ---------- */
   .hero{padding:76px 0 64px;}
-  .hero-grid{
-    display:grid;
-    grid-template-columns:1.1fr 0.9fr;
-    gap:56px;
-    align-items:center;
-  }
-  .hero h1{
-    font-size:clamp(2.1rem, 4vw, 3rem);
-    max-width:18ch;
-  }
-  .hero .lede{
-    font-size:1.1rem;
-    color:var(--ink-soft);
-    max-width:44ch;
-    margin-bottom:1.6em;
-  }
-  .hero-actions{
-    display:flex;
-    align-items:center;
-    gap:20px;
-    flex-wrap:wrap;
-  }
+  .hero-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px; align-items:center;}
+  .hero h1{font-size:clamp(2.1rem, 4vw, 3rem); max-width:18ch;}
+  .hero .lede{font-size:1.1rem; color:var(--ink-soft); max-width:44ch; margin-bottom:1.6em;}
+  .hero-actions{display:flex; align-items:center; gap:20px; flex-wrap:wrap;}
   .hero-actions .secondary-link{
-    font-size:0.95rem;
-    text-decoration:underline;
-    text-underline-offset:3px;
-    color:var(--ink-soft);
+    font-size:0.95rem; text-decoration:underline; text-underline-offset:3px; color:var(--ink-soft);
   }
-  .hero-note{
-    margin-top:22px;
-    font-size:0.85rem;
-    color:var(--ink-soft);
-  }
+  .hero-note{margin-top:22px; font-size:0.85rem; color:var(--ink-soft);}
   .hero-note a{color:var(--teal-deep); font-weight:500; text-underline-offset:3px;}
   .rhythm{width:100%; height:auto;}
 
   /* ---------- Sections ---------- */
   .section{padding:64px 0;}
-  .section-tint{
-    background:var(--panel);
-    border-top:1px solid var(--line);
-    border-bottom:1px solid var(--line);
-  }
-  .section-head{
-    max-width:52ch;
-    margin-bottom:36px;
-  }
+  .section-tint{background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .section-head{max-width:52ch; margin-bottom:36px;}
   .section-head h2{font-size:clamp(1.6rem, 2.6vw, 2.1rem);}
   .section-head p{color:var(--ink-soft); font-size:1.02rem;}
 
   /* ---------- Conditions ---------- */
   .condition-grid{
-    display:grid;
-    grid-template-columns:repeat(3, 1fr);
-    gap:1px;
-    background:var(--line);
-    border:1px solid var(--line);
-    border-radius:var(--radius);
-    overflow:hidden;
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line);
+    border-radius:var(--radius); overflow:hidden;
   }
-  .condition-item{
-    background:var(--panel);
-    padding:22px 24px;
-    font-size:0.98rem;
-  }
-  .condition-item h3{
-    font-size:1.05rem;
-    margin-bottom:4px;
-  }
+  .condition-item{background:var(--panel); padding:22px 24px; font-size:0.98rem;}
+  .condition-item h3{font-size:1.05rem; margin-bottom:4px;}
   .condition-item p{margin:0; color:var(--ink-soft);}
 
-  /* ---------- Providers (arch portraits, one standard frame) ---------- */
+  /* ---------- Providers ---------- */
   .provider-grid{
-    display:grid;
-    grid-template-columns:repeat(2, minmax(0, 1fr));
-    gap:32px;
-    max-width:900px;
-    margin:0 auto;
+    display:grid; grid-template-columns:repeat(2, minmax(0, 1fr));
+    gap:32px; max-width:900px; margin:0 auto;
   }
   .provider-card{
-    background:var(--stone);
-    border:1px solid var(--line);
-    border-radius:22px;
-    padding:14px 14px 0;
-    display:flex;
-    flex-direction:column;
-    overflow:hidden;
+    background:var(--stone); border:1px solid var(--line); border-radius:22px;
+    padding:14px 14px 0; display:flex; flex-direction:column; overflow:hidden;
   }
   .provider-photo{
-    margin:0;
-    aspect-ratio:4 / 5;
+    margin:0; aspect-ratio:4 / 5;
     background:linear-gradient(160deg, #DCE3DA, #C3CFC0);
-    border-radius:14px 14px 14px 14px; /* arch top: calm, modern, ties to the wave motif */
-    overflow:hidden;
+    border-radius:14px; overflow:hidden;
   }
-  .provider-photo img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    object-position:center 18%; /* keeps faces in frame; lower the % to show more of the top */
-  }
+  .provider-photo img{width:100%; height:100%; object-fit:cover; object-position:center 18%;}
   .provider-body{padding:22px 10px 24px;}
   .provider-body h3{font-size:1.3rem; margin-bottom:2px;}
-  .provider-credential{
-    font-size:0.85rem;
-    color:var(--teal-deep);
-    font-weight:500;
-    margin-bottom:10px;
-  }
+  .provider-credential{font-size:0.85rem; color:var(--teal-deep); font-weight:500; margin-bottom:10px;}
   .provider-body p{font-size:0.93rem; color:var(--ink-soft); margin-bottom:14px;}
   .provider-body a{
-    font-size:0.9rem;
-    font-weight:500;
-    color:var(--teal-deep);
-    text-decoration:underline;
-    text-underline-offset:3px;
+    font-size:0.9rem; font-weight:500; color:var(--teal-deep);
+    text-decoration:underline; text-underline-offset:3px;
   }
 
   /* ---------- How it works ---------- */
-  .steps{
-    display:grid;
-    grid-template-columns:repeat(4, 1fr);
-    gap:28px;
-  }
-  .step .num{
-    font-family:'Fraunces', serif;
-    font-size:1.6rem;
-    font-weight:600;
-    color:var(--teal);
-    margin-bottom:10px;
-  }
+  .steps{display:grid; grid-template-columns:repeat(4, 1fr); gap:28px;}
+  .step .num{font-family:'Fraunces', serif; font-size:1.6rem; font-weight:600; color:var(--teal); margin-bottom:10px;}
   .step h3{font-size:1.05rem; margin-bottom:6px;}
   .step p{font-size:0.92rem; color:var(--ink-soft); margin-bottom:0;}
 
   /* ---------- Pricing ---------- */
   .pricing-panel{
-    background:var(--panel);
-    border:1px solid var(--line);
-    border-radius:var(--radius);
-    padding:36px 40px;
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:40px;
+    background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:36px 40px; display:grid; grid-template-columns:1fr 1fr; gap:40px;
   }
   .pricing-col h3{font-size:1.05rem; margin-bottom:14px;}
-  .price-row{
-    display:flex;
-    justify-content:space-between;
-    padding:10px 0;
-    border-bottom:1px solid var(--line);
-    font-size:0.95rem;
-  }
+  .price-row{display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid var(--line); font-size:0.95rem;}
   .price-row:last-child{border-bottom:none;}
   .price-row .amount{font-weight:500;}
-  .insurer-list{
-    display:flex;
-    flex-wrap:wrap;
-    gap:8px;
-    margin-top:4px;
-  }
+  .insurer-list{display:flex; flex-wrap:wrap; gap:8px; margin-top:4px;}
   .insurer-list span{
-    background:var(--stone);
-    border:1px solid var(--line);
-    border-radius:20px;
-    padding:6px 13px;
-    font-size:0.85rem;
-    color:var(--ink-soft);
+    background:var(--stone); border:1px solid var(--line); border-radius:20px;
+    padding:6px 13px; font-size:0.85rem; color:var(--ink-soft);
   }
 
   /* ---------- Referral pathway ---------- */
-  .refer-grid{
-    display:grid;
-    grid-template-columns:0.85fr 1.15fr;
-    gap:48px;
-    align-items:start;
-  }
+  .refer-grid{display:grid; grid-template-columns:0.85fr 1.15fr; gap:48px; align-items:start;}
   .refer-intro h2{font-size:clamp(1.6rem, 2.6vw, 2.1rem);}
   .refer-intro > p{color:var(--ink-soft); font-size:1.02rem; max-width:44ch;}
-  .refer-who{
-    list-style:none;
-    padding:0;
-    margin:0 0 28px;
-    display:flex;
-    flex-wrap:wrap;
-    gap:8px;
-  }
+  .refer-who{list-style:none; padding:0; margin:0 0 28px; display:flex; flex-wrap:wrap; gap:8px;}
   .refer-who li{
-    background:var(--stone);
-    border:1px solid var(--line);
-    border-radius:20px;
-    padding:6px 14px;
-    font-size:0.88rem;
-    color:var(--ink-soft);
+    background:var(--stone); border:1px solid var(--line); border-radius:20px;
+    padding:6px 14px; font-size:0.88rem; color:var(--ink-soft);
   }
-  .refer-steps{
-    list-style:none;
-    padding:0;
-    margin:0 0 24px;
-    counter-reset:rs;
-  }
+  .refer-steps{list-style:none; padding:0; margin:0 0 24px; counter-reset:rs;}
   .refer-steps li{
-    counter-increment:rs;
-    position:relative;
-    padding:0 0 18px 44px;
-    font-size:0.95rem;
-    color:var(--ink-soft);
+    counter-increment:rs; position:relative; padding:0 0 18px 44px;
+    font-size:0.95rem; color:var(--ink-soft);
   }
   .refer-steps li strong{display:block; color:var(--ink); font-weight:600;}
   .refer-steps li::before{
-    content:counter(rs);
-    position:absolute;
-    left:0; top:0;
-    width:30px; height:30px;
-    border-radius:50%;
-    background:var(--sage);
-    color:var(--teal-deep);
-    font-family:'Fraunces', serif;
-    font-weight:600;
-    display:flex;
-    align-items:center;
-    justify-content:center;
+    content:counter(rs); position:absolute; left:0; top:0;
+    width:30px; height:30px; border-radius:50%;
+    background:var(--sage); color:var(--teal-deep);
+    font-family:'Fraunces', serif; font-weight:600;
+    display:flex; align-items:center; justify-content:center;
   }
   .refer-alt{font-size:0.9rem; color:var(--ink-soft);}
   .refer-alt a{color:var(--teal-deep); font-weight:500; text-underline-offset:3px;}
 
-  .refer-form{
-    background:var(--white);
-    border:1px solid var(--line);
-    border-radius:var(--radius);
-    padding:30px 32px 28px;
-  }
-  .refer-form fieldset{
-    border:none;
-    padding:0;
-    margin:0 0 22px;
-    min-width:0;
-  }
-  .refer-form legend{
-    font-family:'Fraunces', serif;
-    font-weight:600;
-    font-size:1.05rem;
-    padding:0;
-    margin-bottom:12px;
-    color:var(--ink);
-  }
+  .refer-form{background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:30px 32px 28px;}
+  .refer-form fieldset{border:none; padding:0; margin:0 0 22px; min-width:0;}
+  .refer-form legend{font-family:'Fraunces', serif; font-weight:600; font-size:1.05rem; padding:0; margin-bottom:12px; color:var(--ink);}
   .field-row{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
   .field{margin-bottom:14px;}
-  .field label, .field .label{
-    display:block;
-    font-size:0.88rem;
-    font-weight:500;
-    margin-bottom:5px;
-  }
+  .field label, .field .label{display:block; font-size:0.88rem; font-weight:500; margin-bottom:5px;}
   .field .opt{font-weight:400; color:var(--ink-soft);}
-  .field input[type=text],
-  .field input[type=tel],
-  .field input[type=email],
-  .field select,
-  .field textarea{
-    width:100%;
-    font:inherit;
-    font-size:1rem; /* 16px stops iOS zoom on focus */
-    padding:11px 13px;
-    border:1.5px solid #BFC3B6;
-    border-radius:9px;
-    background:var(--white);
-    color:var(--ink);
+  .field input[type=text], .field input[type=tel], .field input[type=email], .field select, .field textarea{
+    width:100%; font:inherit; font-size:1rem; padding:11px 13px;
+    border:1.5px solid #BFC3B6; border-radius:9px; background:var(--white); color:var(--ink);
   }
   .field textarea{min-height:92px; resize:vertical;}
-  .field input[aria-invalid=true],
-  .field select[aria-invalid=true]{border-color:var(--error);}
+  .field input[aria-invalid=true], .field select[aria-invalid=true]{border-color:var(--error);}
   .field-hint{font-size:0.8rem; color:var(--ink-soft); margin:5px 0 0;}
   .field-error{font-size:0.82rem; color:var(--error); margin:5px 0 0; display:none;}
   .field-error.show{display:block;}
 
   .choice-row{display:flex; flex-wrap:wrap; gap:8px;}
   .choice{position:relative;}
-  .choice input{
-    position:absolute;
-    opacity:0;
-    inset:0;
-    width:100%;
-    height:100%;
-    margin:0;
-    cursor:pointer;
-  }
+  .choice input{position:absolute; opacity:0; inset:0; width:100%; height:100%; margin:0; cursor:pointer;}
   .choice span{
-    display:block;
-    padding:9px 15px;
-    border:1.5px solid #BFC3B6;
-    border-radius:9px;
-    font-size:0.92rem;
-    background:var(--white);
+    display:block; padding:9px 15px; border:1.5px solid #BFC3B6;
+    border-radius:9px; font-size:0.92rem; background:var(--white);
   }
-  .choice input:checked + span{
-    background:var(--sage);
-    border-color:var(--teal);
-    color:var(--teal-deep);
-    font-weight:500;
-  }
+  .choice input:checked + span{background:var(--sage); border-color:var(--teal); color:var(--teal-deep); font-weight:500;}
   .choice input:focus-visible + span{outline:2.5px solid var(--teal); outline-offset:2px;}
 
   .urgent-note{
-    display:none;
-    background:var(--alert-bg);
-    border:1px solid var(--alert-line);
-    border-radius:10px;
-    padding:14px 16px;
-    font-size:0.9rem;
-    margin:14px 0 0;
+    display:none; background:var(--alert-bg); border:1px solid var(--alert-line);
+    border-radius:10px; padding:14px 16px; font-size:0.9rem; margin:14px 0 0;
   }
   .urgent-note.show{display:block;}
   .urgent-note a{font-weight:600; color:var(--teal-deep);}
 
   .consent{
-    display:flex;
-    gap:12px;
-    align-items:flex-start;
-    background:var(--panel);
-    border:1px solid var(--line);
-    border-radius:10px;
-    padding:14px 16px;
-    margin-bottom:6px;
-    font-size:0.9rem;
+    display:flex; gap:12px; align-items:flex-start;
+    background:var(--panel); border:1px solid var(--line); border-radius:10px;
+    padding:14px 16px; margin-bottom:6px; font-size:0.9rem;
   }
   .consent input{margin:3px 0 0; width:18px; height:18px; flex:none; accent-color:var(--teal);}
   .consent a{color:var(--teal-deep);}
 
-  .form-actions{
-    display:flex;
-    flex-wrap:wrap;
-    gap:12px;
-    margin-top:20px;
-  }
+  .form-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:20px;}
   .form-actions .btn{padding:13px 24px;}
   .form-note{font-size:0.8rem; color:var(--ink-soft); margin:14px 0 0;}
-  .form-status{
-    display:none;
-    margin-top:16px;
-    padding:14px 16px;
-    border-radius:10px;
-    font-size:0.93rem;
-  }
+  .form-status{display:none; margin-top:16px; padding:14px 16px; border-radius:10px; font-size:0.93rem;}
   .form-status.show{display:block;}
   .form-status.ok{background:var(--sage); border:1px solid #B9C7B6; color:var(--teal-deep);}
   .form-status.err{background:#FBEAE6; border:1px solid #E2B5AB; color:var(--error);}
@@ -572,15 +384,9 @@
 
   /* ---------- Symmetry teaser ---------- */
   .symmetry-band{
-    background:var(--teal);
-    color:var(--white);
-    border-radius:var(--radius);
-    padding:38px 44px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:32px;
-    flex-wrap:wrap;
+    background:var(--teal); color:var(--white); border-radius:var(--radius);
+    padding:38px 44px; display:flex; align-items:center; justify-content:space-between;
+    gap:32px; flex-wrap:wrap;
   }
   .symmetry-band h2{color:var(--white); font-size:1.4rem; max-width:26ch; margin-bottom:0.5em;}
   .symmetry-band p{color:#D6E4E2; max-width:38ch; margin-bottom:0;}
@@ -589,55 +395,21 @@
 
   /* ---------- FAQ ---------- */
   .faq-list{max-width:72ch;}
-  details{
-    border-bottom:1px solid var(--line);
-    padding:18px 0;
-  }
+  details{border-bottom:1px solid var(--line); padding:18px 0;}
   details summary{
-    cursor:pointer;
-    list-style:none;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    font-weight:500;
-    font-size:1.02rem;
+    cursor:pointer; list-style:none; display:flex; justify-content:space-between;
+    align-items:center; font-weight:500; font-size:1.02rem;
   }
   details summary::-webkit-details-marker{display:none;}
-  details summary .plus{
-    font-family:'Fraunces', serif;
-    font-size:1.3rem;
-    color:var(--teal);
-    transition:transform 0.15s ease;
-  }
+  details summary .plus{font-family:'Fraunces', serif; font-size:1.3rem; color:var(--teal); transition:transform 0.15s ease;}
   details[open] summary .plus{transform:rotate(45deg);}
-  details p{
-    margin-top:12px;
-    color:var(--ink-soft);
-    font-size:0.96rem;
-    max-width:62ch;
-  }
+  details p{margin-top:12px; color:var(--ink-soft); font-size:0.96rem; max-width:62ch;}
   details p a{color:var(--teal-deep); font-weight:500;}
 
   /* ---------- Footer ---------- */
-  footer{
-    background:var(--ink);
-    color:#D8DBD5;
-    padding:56px 0 32px;
-    margin-top:20px;
-  }
-  .footer-grid{
-    display:grid;
-    grid-template-columns:1.4fr 1fr 1fr;
-    gap:40px;
-    margin-bottom:40px;
-  }
-  footer h2{
-    font-family:'Fraunces', serif;
-    color:var(--white);
-    font-size:1rem;
-    margin-bottom:14px;
-    font-weight:600;
-  }
+  footer{background:var(--ink); color:#D8DBD5; padding:56px 0 32px; margin-top:20px;}
+  .footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; margin-bottom:40px;}
+  footer h2{font-family:'Fraunces', serif; color:var(--white); font-size:1rem; margin-bottom:14px; font-weight:600;}
   footer .logo{color:var(--white);}
   footer .logo img{height:30px;}
   footer p{color:#AEB3A9; font-size:0.92rem;}
@@ -646,31 +418,19 @@
   footer a{color:#C7CBC0; text-decoration:none; font-size:0.92rem;}
   footer a:hover{color:var(--white);}
   .footer-bottom{
-    border-top:1px solid #333B34;
-    padding-top:24px;
-    display:flex;
-    justify-content:space-between;
-    flex-wrap:wrap;
-    gap:10px;
-    font-size:0.82rem;
-    color:#8B9186;
+    border-top:1px solid #333B34; padding-top:24px;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    font-size:0.82rem; color:#8B9186;
   }
 
   /* ---------- Responsive ---------- */
-  /* Collapse to the menu button before the 7 links + CTA can crowd the logo */
   @media (max-width: 1100px){
     .nav-row{justify-content:space-between;}
     nav.primary-nav{
-      position:fixed;
-      top:64px; left:0; right:0;
-      background:var(--stone);
-      border-bottom:1px solid var(--line);
-      flex-direction:column;
-      align-items:flex-start;
-      justify-content:flex-start;
-      gap:0;
-      padding:8px 28px 18px;
-      display:none;
+      position:fixed; top:64px; left:0; right:0;
+      background:var(--stone); border-bottom:1px solid var(--line);
+      flex-direction:column; align-items:flex-start; justify-content:flex-start;
+      gap:0; padding:8px 28px 18px; display:none;
     }
     nav.primary-nav.open{display:flex;}
     nav.primary-nav a{padding:10px 0; width:100%; font-size:1rem;}
@@ -699,18 +459,18 @@
 <link rel="stylesheet" href="nav.css"/>
 </head>
 <body>
-	<script src="nav.js"></script>
+<script src="nav.js" defer></script>
 
 <div class="crisis-strip">
   <div class="wrap">
     <span>If you or someone you know is in immediate danger, please act now.</span>
-    <span><a href="tel:+254113111931">Tap to call crisis line: +254 703711711</a> · <a href="#emergency">More emergency contacts</a></span>
+    <span><a href="tel:+254113111931">Tap to call crisis line: +254 703711711</a> &middot; <a href="#emergency">More emergency contacts</a></span>
   </div>
 </div>
 
 <header>
   <div class="wrap nav-row">
-    <a href="index.html" class="logo"><img src="images/luamline.png" alt="Luam logo" width="34" height="34"><span>Lu<span>a</span>m</span></a>
+    <a href="/" class="logo" aria-label="Luam home"><img src="images/luamline.png" alt="Luam logo" width="34" height="34"><span>Lu<span>a</span>m</span></a>
     <nav class="primary-nav" id="primaryNav" aria-label="Main">
       <a href="#conditions">What we treat</a>
       <a href="#providers">Our clinicians</a>
@@ -730,19 +490,18 @@
 <main id="top">
 
   <!-- ---------- HERO ---------- -->
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div>
-        <h1>Psychiatrist and psychologist in Nairobi: confidential care from licensed clinicians.</h1>
-        <p class="lede">Luam connects you with licensed Kenyan psychiatrists and psychologists for confidential, professional treatment — not general wellness advice.</p>
+        <h1 id="hero-title">Psychiatrist and psychologist in Nairobi: confidential care from licensed clinicians.</h1>
+        <p class="lede">Luam connects you with licensed Kenyan psychiatrists and psychologists for confidential, professional mental health treatment, not general wellness advice.</p>
         <div class="hero-actions">
           <a href="ServiceBooking.html" class="btn">Book a consultation</a>
           <a href="#conditions" class="secondary-link">Not sure this is for you? See what we treat</a>
         </div>
-        <p class="hero-note">Sessions available in person in Nairobi and by video. First-time patients are usually seen within a week. <br>Doctor, school, employer or family member? <a href="#refer" data-track="hero_refer">Refer someone in two minutes</a>.</p>
+        <p class="hero-note">Sessions available in person in Nairobi and by online video consultation across Kenya. First-time patients are usually seen within a week. <br>Doctor, school, employer or family member? <a href="#refer" data-track="hero_refer">Refer someone in two minutes</a>.</p>
       </div>
       <div>
-        <!-- Signature illustration: calm repeating rhythm, echoing "Symmetry" -->
         <svg class="rhythm" viewBox="0 0 480 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A calm, evenly spaced wave pattern">
           <rect width="480" height="360" rx="18" fill="#DCE3DA"/>
           <g stroke="#2B5959" stroke-width="2.4" stroke-linecap="round" fill="none">
@@ -757,18 +516,18 @@
   </section>
 
   <!-- ---------- CONDITIONS ---------- -->
-  <section class="section" id="conditions">
+  <section class="section" id="conditions" aria-labelledby="conditions-title">
     <div class="wrap">
       <div class="section-head">
-        <h2>Conditions we treat in Nairobi: depression, anxiety, trauma and more.</h2>
-        <p>It's okay to ask for help with any of this. People come to us at very different stages — some in crisis, some after months of feeling unlike themselves. Both are good reasons to book a first appointment.</p>
+        <h2 id="conditions-title">Mental health conditions we treat in Nairobi: depression, anxiety, trauma and more.</h2>
+        <p>It's okay to ask for help with any of this. People come to us at very different stages. Some are in crisis, some after months of feeling unlike themselves. Both are good reasons to book a first appointment.</p>
       </div>
       <div class="condition-grid">
         <div class="condition-item"><h3>Depression</h3><p>Persistent low mood, loss of interest, or exhaustion that won't lift.</p></div>
-        <div class="condition-item"><h3>Anxiety</h3><p>Constant worry, panic attacks, or a racing mind you can't switch off.</p></div>
+        <div class="condition-item"><h3>Anxiety &amp; panic attacks</h3><p>Constant worry, panic attacks, or a racing mind you can't switch off.</p></div>
         <div class="condition-item"><h3>Trauma &amp; PTSD</h3><p>Difficult past experiences still affecting your body, sleep, or relationships.</p></div>
         <div class="condition-item"><h3>Bipolar disorder</h3><p>Mood swings between highs and lows that disrupt daily life.</p></div>
-        <div class="condition-item"><h3>Psychosis</h3><p>Hearing, seeing, or believing things others don't — and needing a proper diagnosis.</p></div>
+        <div class="condition-item"><h3>Psychosis</h3><p>Hearing, seeing, or believing things others don't, and needing a proper diagnosis.</p></div>
         <div class="condition-item"><h3>Grief &amp; loss</h3><p>Struggling to process the death of someone close to you.</p></div>
         <div class="condition-item"><h3>Burnout</h3><p>Feeling depleted by work or caregiving, with no capacity left over.</p></div>
         <div class="condition-item"><h3>Substance use</h3><p>Wanting support to change your relationship with alcohol or drugs.</p></div>
@@ -778,46 +537,44 @@
   </section>
 
   <!-- ---------- PROVIDERS ---------- -->
-  <section class="section section-tint" id="providers">
+  <section class="section section-tint" id="providers" aria-labelledby="providers-title">
     <div class="wrap">
       <div class="section-head">
-        <h2>Our psychiatrists and psychologists in Nairobi.</h2>
-	<p>Every Luam session is with a named, licensed psychiatrist or psychologist — never a general "wellness coach." You can verify any clinician's registration directly with the <a href="https://cprb.ecitizen.go.ke/" target="_blank" rel="noopener">Councilors and Psychologists Board </a>| |<a href="https://clinicalofficerscouncil.org/" target="_blank" rel="noopener"> Clinical Officers Council </a></p>
+        <h2 id="providers-title">Our psychiatrists and psychologists in Nairobi.</h2>
+        <p>Every Luam session is with a named, licensed psychiatrist or psychologist, never a general "wellness coach." You can verify any clinician's registration directly with the <a href="https://cprb.ecitizen.go.ke/" target="_blank" rel="noopener">Councilors and Psychologists Board</a> | <a href="https://clinicalofficerscouncil.org/" target="_blank" rel="noopener">Clinical Officers council</a>.</p>
       </div>
       <div class="provider-grid">
         <article class="provider-card">
           <figure class="provider-photo">
-            <img src="images/psychiatristPic2rm.jpeg" alt="Portrait of Hyline Keya Morara, psychiatrist" width="640" height="800" loading="lazy">
+            <img src="images/psychiatristPic2rm.jpeg" alt="Dr. Hyline Keya Morara, licensed psychiatrist in Nairobi" width="640" height="800" loading="lazy" decoding="async">
           </figure>
           <div class="provider-body">
             <h3>Dr. Hyline Keya Morara</h3>
-            <div class="provider-credential">Licenced clinical psychiatrist - Registration no: 11565</div>
-            <p>I assess, diagnose and treat mental conditions alongside medical management.</p>
+            <div class="provider-credential">Licensed clinical psychiatrist &middot; Registration no: 11565</div>
+            <p>I assess, diagnose and treat mental health conditions alongside medical management.</p>
             <a href="ServiceBooking.html" data-track="practitioner_book" data-track-label="Hyline Keya Morara">Book a consultation with Dr. Hyline Keya Morara</a>
           </div>
         </article>
         <article class="provider-card">
           <figure class="provider-photo">
-            <img src="images/psychologistPic.jpeg" alt="Portrait of Dr. Mwaniga Mwavua, clinical psychologist" width="640" height="800" loading="lazy">
+            <img src="images/psychologistPic.jpeg" alt="Dr. Mwaniga Mwavua, licensed clinical psychologist in Nairobi" width="640" height="800" loading="lazy" decoding="async">
           </figure>
           <div class="provider-body">
-            <h3>Dr. Mwaniga Mwavua PhD.</h3>
-            <div class="provider-credential">Licensed Clinical Psychologist — License no: CP0352P26</div>
-            <p>I give Interpersonal Therapy to Adolescents and adults, individuals (interpersonal/virtual), couples and partners, Group therapy and Corporate mental wellness.</p>
+            <h3>Dr. Mwaniga Mwavua PhD</h3>
+            <div class="provider-credential">Licensed Clinical Psychologist &middot; License no: CP0352P26</div>
+            <p>I provide interpersonal therapy to adolescents and adults: individual sessions (in person or virtual), couples and partners therapy, group therapy and corporate mental wellness.</p>
             <a href="ServiceBooking.html" data-track="practitioner_book" data-track-label="Dr. Mwaniga Mwavua">Book a consultation with Dr. Mwaniga Mwavua</a>
           </div>
         </article>
-        <!-- Third clinician (when ready): copy a card above, then change the grid to
-             repeat(3, minmax(0, 1fr)) and max-width to 1120px in .provider-grid -->
       </div>
     </div>
   </section>
 
   <!-- ---------- HOW IT WORKS ---------- -->
-  <section class="section" id="how-it-works">
+  <section class="section" id="how-it-works" aria-labelledby="how-title">
     <div class="wrap">
       <div class="section-head">
-        <h2>What happens after you book.</h2>
+        <h2 id="how-title">How to book a psychiatrist or psychologist with Luam.</h2>
       </div>
       <div class="steps">
         <div class="step">
@@ -828,27 +585,27 @@
         <div class="step">
           <div class="num">2</div>
           <h3>First consultation</h3>
-          <p>A 45–6minute session to understand what's going on and answer your questions.</p>
+          <p>A 45&ndash;60 minute session to understand what's going on and answer your questions.</p>
         </div>
         <div class="step">
           <div class="num">3</div>
           <h3>A plan, not just advice</h3>
-          <p>You leave with a clear next step — therapy, medication, both, or a referral.</p>
+          <p>You leave with a clear next step: therapy, medication, both, or a referral.</p>
         </div>
         <div class="step">
           <div class="num">4</div>
           <h3>Ongoing care</h3>
           <p>Ongoing sessions, and optional daily check-ins between them with Symmetry.</p>
         </div>
-    </div>
+      </div>
     </div>
   </section>
 
   <!-- ---------- PRICING ---------- -->
-  <section class="section section-tint" id="pricing">
+  <section class="section section-tint" id="pricing" aria-labelledby="pricing-title">
     <div class="wrap">
       <div class="section-head">
-        <h2>Therapy and psychiatry fees in Nairobi, and insurance.</h2>
+        <h2 id="pricing-title">Therapy and psychiatry fees in Nairobi, and insurance.</h2>
         <p>Knowing the cost shouldn't be a barrier to booking. Here's what to expect.</p>
       </div>
       <div class="pricing-panel">
@@ -857,25 +614,23 @@
           <div class="price-row"><span>Initial consultation</span><span class="amount">KES 3,000</span></div>
           <div class="price-row"><span>Follow-up session</span><span class="amount">KES 3,000</span></div>
           <div class="price-row"><span>Video consultation</span><span class="amount">KES 3,000</span></div>
-          <div class="price-row"><span>Sliding-scale support</span><span class="amount">Available — ask us</span></div>
+          <div class="price-row"><span>Sliding-scale support</span><span class="amount">Available, ask us</span></div>
         </div>
         <div class="pricing-col">
           <h3>Insurance we accept</h3>
-          <!--<div class="insur-list">
-            <span>[Insurer]</span><span>[Insurer]</span><span>[Insurer]</span>
-            <span>[Insurer]</span><span>[Insurer]</span><span>[Insurer]</span>
-	  </div>-->
-          <p style="margin-top:16px; font-size:0.88rem;">Don't see your provider listed? Message us — we can usually confirm cover before your first session.</p>
+          <!-- Add real insurers here when confirmed (never publish placeholders):
+          <div class="insurer-list"><span>Insurer name</span></div> -->
+          <p style="margin-top:16px; font-size:0.88rem;">Don't see your provider listed? Message us and we can usually confirm cover before your first session.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ---------- REFERRALS ---------- -->
-  <section class="section" id="refer">
+  <section class="section" id="refer" aria-labelledby="refer-title">
     <div class="wrap refer-grid">
-     <div class="refer-intro">
-        <h2>Refer someone to a psychiatrist or psychologist.</h2>
+      <div class="refer-intro">
+        <h2 id="refer-title">Refer someone to a psychiatrist or psychologist.</h2>
         <p>No letter or paperwork needed. Tell us who to contact and why, and we take it from there.</p>
 
         <ul class="refer-who" aria-label="Who can refer">
@@ -891,7 +646,7 @@
           <li><strong>You get confirmation</strong>We confirm we received your referral. Beyond that, we share nothing about their care unless they allow it.</li>
         </ol>
 
-        <p class="refer-alt">Prefer to talk? Call <a href="tel:+254113111931">+254 113 111 931</a> or email <a href="mailto:hello@luam.co.ke">hello@luam.co.ke</a>. Referring for yourself? <a href="ServiceBooking.html">Book directly</a>.</p>
+        <p class="refer-alt">Prefer to talk? Call <a href="tel:+254113111931">+254 113 111 931</a> or email <a href="mailto:hello@luam.co.ke">hello@luam.co.ke</a>. Referring for yourself? <a href="ServiceBooking.html">Book a consultation directly</a>.</p>
       </div>
 
       <form class="refer-form" id="referralForm" novalidate aria-labelledby="referFormTitle">
@@ -946,7 +701,7 @@
               <p class="field-error" id="rName-err">Please enter your name.</p>
             </div>
             <div class="field">
-              <label for="rRole">You are a…</label>
+              <label for="rRole">You are a&hellip;</label>
               <select id="rRole" name="referrer_role">
                 <option>Family member or friend</option>
                 <option>Doctor or clinician</option>
@@ -988,37 +743,42 @@
     </div>
   </section>
 
-  <!-- ---------- SYMMETRY ---------- --
+  <!-- Symmetry section (disabled until launch):
   <section class="section">
     <div class="wrap">
       <div class="symmetry-band">
         <div>
           <h2>Between sessions, Symmetry helps you notice your own patterns.</h2>
-          <p>A short daily check-in, built with your clinician's input — not a replacement for care, a companion to it.</p>
+          <p>A short daily check-in, built with your clinician's input. Not a replacement for care, a companion to it.</p>
         </div>
         <a href="https://symmetry.luamavelis.workers.dev/" class="btn">See how Symmetry works</a>
       </div>
     </div>
-  </section>-->
+  </section>
+  -->
 
   <!-- ---------- FAQ ---------- -->
-  <section class="section section-tint" id="faq">
+  <section class="section section-tint" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
       <div class="section-head">
-        <h2>Common questions about seeing a psychiatrist or psychologist.</h2>
+        <h2 id="faq-title">Common questions about seeing a psychiatrist or psychologist.</h2>
       </div>
       <div class="faq-list">
-        <deils>
+        <details>
           <summary>Is everything I say confidential?<span class="plus" aria-hidden="true">+</span></summary>
-          <p>Yes. What you discuss with your clinician stays between you, in line with professional and legal confidentiality standards — with the only exceptions being situations where there's a risk to your safety or someone else's, which your clinician will always explain clearly.</p>
+          <p>Yes. What you discuss with your clinician stays between you, in line with professional and legal confidentiality standards, with the only exceptions being situations where there's a risk to your safety or someone else's, which your clinician will always explain clearly.</p>
         </details>
         <details>
-          <summary>What actually happens in the first session?<span cls="plus" aria-hidden="true">+</span></summary>
-          <p>Your clinician will ask about what's brought you in, your history, and what support looks like for you. There's no obligation to have the "right words" — it's a conversation, not a test.</p>
+          <summary>What actually happens in the first session?<span class="plus" aria-hidden="true">+</span></summary>
+          <p>Your clinician will ask about what's brought you in, your history, and what support looks like for you. There's no obligation to have the "right words". It's a conversation, not a test.</p>
+        </details>
+        <details>
+          <summary>How much does a session cost?<span class="plus" aria-hidden="true">+</span></summary>
+          <p>An initial consultation, a follow-up session and a video consultation each cost KES 3,000. Sliding-scale support is available on request. See our <a href="#pricing">pricing and insurance details</a>.</p>
         </details>
         <details>
           <summary>Can I have sessions by video instead of in person?<span class="plus" aria-hidden="true">+</span></summary>
-          <p>Yes, most of our clinicians offer video consultations, and many patients continue tir entire course of care this way.</p>
+          <p>Yes, most of our clinicians offer video consultations, and many patients continue their entire course of care this way.</p>
         </details>
         <details>
           <summary>Do I need a referral to book?<span class="plus" aria-hidden="true">+</span></summary>
@@ -1042,7 +802,7 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <a href="#top" class="logo"><img src="images/luamline.png" alt="Luam logo" width="30" height="30"><span>Lu<span>a</span>m</span></a>
+        <a href="#top" class="logo"><img src="images/luamline.png" alt="Luam logo" width="30" height="30" loading="lazy"><span>Lu<span>a</span>m</span></a>
         <p style="margin-top:14px;">Patterns of mind. Psychiatric and psychological care in Nairobi.</p>
       </div>
       <div>
@@ -1060,6 +820,7 @@
           <li><a href="mailto:hello@luam.co.ke">hello@luam.co.ke</a></li>
           <li><a href="tel:+254113111931">+254 113 111 931</a></li>
           <li>Nairobi, Kenya</li>
+          <li><a href="ServiceBooking.html">Book a consultation</a></li>
           <li><a href="#refer">Refer someone</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="Privacy.html">Privacy</a></li>
@@ -1068,7 +829,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Luam. Patterns of mind.</span>
+      <span>&copy; 2026 Luam. Patterns of mind.</span>
       <span>This site does not replace emergency medical care.</span>
     </div>
   </div>
@@ -1092,15 +853,6 @@
 <!-- ---------- Referral form logic ---------- -->
 <script>
 (function(){
-  /* CONFIG -----------------------------------------------------------
-     REFERRAL_ENDPOINT: paste a form-handler URL (e.g. a Formspree,
-     Google Apps Script or Cloudflare Worker endpoint) to have referrals
-     delivered directly with no email app needed. Leave blank and the
-     form falls back to opening a pre-filled email, so it works today
-     with no backend.
-     WHATSAPP_NUMBER: digits only, country code first, no "+". Confirm
-     this number is on WhatsApp, or change it.
-  ------------------------------------------------------------------ */
   var REFERRAL_ENDPOINT = "";
   var REFERRAL_EMAIL   = "hello@luam.co.ke";
   var WHATSAPP_NUMBER  = "254113111931";
@@ -1115,7 +867,6 @@
   function val(id){ return (document.getElementById(id).value || '').trim(); }
   function radio(name){ var r = form.querySelector('input[name="'+name+'"]:checked'); return r ? r.value : ''; }
 
-  // Show crisis guidance the moment "Urgent" is chosen
   form.querySelectorAll('input[name="urgency"]').forEach(function(r){
     r.addEventListener('change', function(){
       urgentNote.classList.toggle('show', radio('urgency') === 'Urgent');
@@ -1149,7 +900,6 @@
     return bad.length === 0;
   }
 
-  // Clear an error as soon as the person fixes the field
   ['pName','pPhone','rName','rContact'].forEach(function(id){
     document.getElementById(id).addEventListener('input', function(){ setError(id, false); });
   });
@@ -1203,14 +953,14 @@
 
   form.addEventListener('submit', function(e){
     e.preventDefault();
-    if(document.getElementById('rWebsite').value) return; // bot trap
+    if(document.getElementById('rWebsite').value) return;
     if(!validate()) return;
     var d = collect();
 
     if(REFERRAL_ENDPOINT){
       submit.disabled = true;
-      submit.textContent = 'Sending…';
-    fetch(REFERRAL_ENDPOINT, {
+      submit.textContent = 'Sending\u2026';
+      fetch(REFERRAL_ENDPOINT, {
         method:'POST',
         headers:{'Content-Type':'application/json','Accept':'application/json'},
         body: JSON.stringify(d)
@@ -1225,7 +975,6 @@
         submit.textContent = 'Send referral';
       });
     } else {
-      // No backend configured: open a pre-filled email
       var subject = 'Referral (' + d.urgency + '): ' + d.patient_name;
       window.location.href = 'mailto:' + REFERRAL_EMAIL +
         '?subject=' + encodeURIComponent(subject) +
